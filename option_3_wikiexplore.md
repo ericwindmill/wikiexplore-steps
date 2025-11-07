@@ -1,0 +1,5 @@
+I want to teach @wikiexplore-provider as a intro to Flutter workshop. The workshop will start with a version of this app that has less features, and then we will add features one by one, teaching the concepts as we go. Create multiple apps in the @checkpoints directory that act as steps from one lesson to the next. 
+
+Throughout the workshop, I want to build up the "on_this_day" feature, so the first step of the checkpoints (the starting app), should start without this feature. Not only should we add the feature, we also want to add the tangential code that goes with it, like the repository, the HTTP call, the view model, provider, and page view. We should also add the navigation to this feature, and the bottom navigation bar item. We should also add the provider to the app, and the view model to the provider. We should also add the animation to the list items, and all of the other details.
+
+Basically, I want to teach an intro to Flutter workshop that teaches about UI and app architecture using primarily the on-this-day feature. Please create several app checkpoints, one for each major addition to the app.
