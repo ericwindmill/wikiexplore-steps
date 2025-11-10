@@ -1,7 +1,7 @@
 import 'package:flutter/cupertino.dart';
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:wikiexplore_provider/util/scroll_behavior_util.dart';
 
 import 'features/article/page_view.dart';
 import 'features/article/repository.dart';
@@ -13,16 +13,6 @@ import 'features/saved_articles/view_model.dart';
 import 'ui/app_theme.dart';
 import 'ui/breakpoint.dart';
 import 'ui/build_context_util.dart';
-
-// This is not going to be included in the tutorial.
-class CustomScrollBehavior extends CupertinoScrollBehavior {
-  // Override behavior methods and getters like dragDevices
-  @override
-  Set<PointerDeviceKind> get dragDevices => {
-    PointerDeviceKind.touch,
-    PointerDeviceKind.mouse,
-  };
-}
 
 void main() async {
   runApp(
@@ -56,9 +46,7 @@ class MainApp extends StatelessWidget {
     return Builder(
       builder: (context) {
         return MaterialApp(
-          theme: context.isCupertino
-              ? AppTheme.cupertinoLightTheme
-              : AppTheme.materialLightTheme,
+          theme: AppTheme.cupertinoLightTheme,
           debugShowCheckedModeBanner: false,
           scrollBehavior: CustomScrollBehavior(),
           home: const HomeView(),
