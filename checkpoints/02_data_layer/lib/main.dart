@@ -38,6 +38,8 @@ void main() async {
           ),
           lazy: false,
         ),
+        // TODO: Register the TimelineViewModel.
+        // It should depend on the TimelineRepository.
         ChangeNotifierProvider(
           create: (context) => SavedArticlesViewModel(
             repository: context.read<SavedArticlesRepository>(),

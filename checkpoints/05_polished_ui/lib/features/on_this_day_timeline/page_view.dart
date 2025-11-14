@@ -5,6 +5,8 @@
  */
 
 import 'package:flutter/material.dart';
+// TODO: Import flutter_animate.
+// import 'package:flutter_animate/flutter_animate.dart';
 import 'package:wikiexplore_provider/data/wikipedia.dart';
 
 import '../../ui/app_theme.dart';
@@ -81,6 +83,10 @@ class TimelinePageView extends StatelessWidget {
             }
 
             final OnThisDayEvent event = viewModel.filteredEvents[index - 1];
+            // TODO: Add entrance animations to TimelineListItem.
+            // 1. Use .animate().
+            // 2. Add .fade(duration: 500.ms, delay: (50 * index).ms).
+            // 3. Add .slideY(begin: .1, end: 0, curve: Curves.easeOutQuad).
             return TimelineListItem(
               event: event,
             );

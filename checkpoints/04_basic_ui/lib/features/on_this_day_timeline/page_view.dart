@@ -81,6 +81,9 @@ class TimelinePageView extends StatelessWidget {
             }
 
             final OnThisDayEvent event = viewModel.filteredEvents[index - 1];
+            // TODO: Replace ListTile with TimelineListItem.
+            // TODO: Add entrance animations using flutter_animate.
+            // e.g. .animate().fade().slideY()
             return ListTile(
                   leading: Text(event.year?.absYear ?? ''),
                   title: Text(event.text),
